@@ -4,6 +4,6 @@ from .views import gamespage, gamepage
 urlpatterns = [
 
     path('', gamespage, name="Home"),
-    path('game/<int:game_id>/', gamepage, name="GameDetails"),
+    path('game/<int:game_id>/', gamepage, name="GameDetail"),
 
 ]
