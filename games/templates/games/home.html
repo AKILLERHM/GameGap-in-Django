@@ -185,7 +185,7 @@
 
             {% for game in games %}
 
-                <a href="{% url 'Home' game_id=game.id %}"
+                <a href="{% url 'GameDetail' game_id=game.id %}"
                    class="card">
 
                     <img src="{{ game.cover }}"
@@ -216,22 +216,22 @@
     </main>
 
     <nav>
-        <a href="{% url 'home_page' %}" class="active">
+        <a href="{% url 'Home' %}" class="active">
             <i class="fas fa-home"></i>
             <span>Home</span>
         </a>
 
-        <a href="{% url 'search_page' %}">
+        <a href="">
             <i class="fas fa-search"></i>
             <span>Search</span>
         </a>
 
-        <a href="{% url 'news_page' %}">
+        <a href="">
             <i class="fas fa-newspaper"></i>
             <span>News</span>
         </a>
 
-        <a href="{% url 'account' %}">
+        <a href="">
             <i class="fas fa-user"></i>
             <span>Account</span>
         </a>

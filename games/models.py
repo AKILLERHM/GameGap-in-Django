@@ -63,5 +63,5 @@ class GameVideo(models.Model):
     vid = models.URLField()
     name = models.CharField(max_length=64, null=True, blank=True)
 
-    def __Str__(self):
+    def __str__(self):
         return f"{self.game.title} ---> {self.name}"

@@ -17,7 +17,8 @@ def gamespage(request):
 
 @api_view(['GET'])
 @renderer_classes([TemplateHTMLRenderer])
-def gamepage(request, games_id):
-    game = get_object_or_404(Game, id=games_id)
+def gamepage(request, game_id):
+    game = get_object_or_404(Game, id=game_id)
     serializer = GamesSerializers(game)
-    return Response({'games': serializer.data}, template_name='game_page.html')
+    return Response({'game': serializer.data}, 
+                    template_name='games/game_page.html')

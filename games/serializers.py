@@ -21,6 +21,10 @@ class GamesSerializers(serializers.ModelSerializer):
 
     images = GameImageSerializers(many=True, read_only=True)
     videos = GameVideoSerializers(many=True, read_only=True)
+
+    developer = serializers.StringRelatedField(many=True)
+    genre = serializers.StringRelatedField(many=True)
+    platform = serializers.StringRelatedField(many=True)
     
     class Meta:
         model = Game
